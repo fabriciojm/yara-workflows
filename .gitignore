@@ -1,0 +1,7 @@
+phase-1/.terraform/
+phase-1/*.tfstate
+phase-1/*.tfstate.*
+phase-1/crash.log
+phase-1/crash.*.log
+phase-1/*.tfvars
+phase-1/*.tfvars.json
