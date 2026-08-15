@@ -3,6 +3,7 @@ python = "latest"
 pipx = "latest"
 azure-cli = "latest"
 terraform = "latest"
+kubectl = "latest"
 
 [tasks.setup]
 run = "./scripts/setup.sh"
