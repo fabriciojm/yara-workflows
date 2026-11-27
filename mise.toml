@@ -1,12 +1,10 @@
 [tools]
 python = "latest"
 pipx = "latest"
-azure-cli = "latest"
+azure-cli = { version = "latest", uvx_args = "--prerelease=allow" }
 terraform = "latest"
 kubectl = "latest"
+codex = "latest"
 
-[tasks.setup]
-run = "./scripts/setup.sh"
-
-[tasks.azure-login]
-run = "./scripts/azure-login.sh"
+[env]
+KUBECONFIG = "/workspaces/yara-workflows/kubeconfig"
